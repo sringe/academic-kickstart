@@ -20,6 +20,25 @@ custom_css = ["css/custom.css"]
 
 {{< gallery album="2021_04_GroupDinner" >}}
 -->
+<h2 class="headline"><span>11/2026: KECS Fall Meeting, Jeju </span></h2>
+{{< gallery album="2026_11_KECS_conf" >}}
+
+<br>
+
+<h2 class="headline"><span>11/2026: Visit of Prof. Thomas D Swinburne, Univ of Michigan </span></h2>
+{{< gallery album="2026_11_Visit_of_Prof.Tom" >}}
+
+<br>
+
+<h2 class="headline"><span>11/2026: MMM12 conference, Jeju </span></h2>
+{{< gallery album="2026_11_MMM12_conf" >}}
+
+<br>
+
+<h2 class="headline"><span>10/2026: KIM Fall Meeting, Daejeon</span></h2>
+{{< gallery album="2026_10_KIMM_conf" >}}
+
+<br>
 
 <h2 class="headline"><span>10/2026: Group outing</span></h2>
 {{< gallery album="2026_10_Group_outing" >}}
